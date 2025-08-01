@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Get in Touch</h1>
+    <form id="contactForm" onsubmit="return validateForm()">
+      <label>Full Name</label>
+      <input type="text" id="fullname" placeholder="Your name" required>
+
+      <label>Email Address</label>
+      <input type="email" id="email" placeholder="example@mail.com" required>
+
+      <label>Subject</label>
+      <input type="text" id="subject" placeholder="Subject" required>
+
+      <label>Message</label>
+      <textarea id="message" rows="5" placeholder="Type your message..." required></textarea>
+
+      <button type="submit">submit</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
